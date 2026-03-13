@@ -8,7 +8,7 @@
 3. [pictures](https://github.com/xiunja/project/tree/main/pictures) - папка с картинками и визуализациями для Parsing_VK.ipynb
 
 <img align="left" src="pictures/main.png" height="400" width="600">
-
+<br clear="left"/>
 
 
 ## Таблица по топ-5 регионов по N показателю :question: 👩🏻‍💻
